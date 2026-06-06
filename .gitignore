@@ -1,0 +1,11 @@
+.env
+*.pyc
+__pycache__/
+output/scenes/
+output/final/
+output/bgm.mp3
+output/pipeline.log
+output/progress.json
+*.json
+!.env.template
+token.json
